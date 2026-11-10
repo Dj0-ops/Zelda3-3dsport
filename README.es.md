@@ -15,7 +15,7 @@ Hace falta tu propia ROM americana.
 - Tres modos de vista: normal (256 px), ancha (400 px) y estirada.
 - En la pantalla de abajo se ve el mapa, los corazones, los objetos y unos botones.
 - Un modo "QoL" con algunas mejoras de comodidad, y algunas mecánicas de la versión de GBA
-  y de Redux (todavía en proceso) basado en el proyecto de ShadowOne333/The-Legend-of-Zelda-Redux.
+  y de Redux (todavía en proceso) basado en el proyecto de [ShadowOne333/The-Legend-of-Zelda-Redux](https://github.com/ShadowOne333/The-Legend-of-Zelda-Redux).
 - Menú de idioma al arrancar (inglés, más los idiomas que construyas con tu propia ROM traducida).
 
 ## El constructor de assets
