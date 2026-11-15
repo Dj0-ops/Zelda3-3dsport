@@ -11,11 +11,12 @@ Hace falta tu propia ROM americana.
 
 ## Lo que hace hasta ahora
 
-- Corre en una Old 3DS a unos 29 cuadros por segundo, con la lógica del juego a 60.
+- Corre en una Old 3DS con la lógica del juego a 60 por segundo. La imagen llega a unos 59 en vista normal;
+  en vista ancha va de 29 a 59 según la zona (todavía en optimización).
 - Tres modos de vista: normal (256 px), ancha (400 px) y estirada.
 - En la pantalla de abajo se ve el mapa, los corazones, los objetos y unos botones.
 - Un modo "QoL" con algunas mejoras de comodidad, y algunas mecánicas de la versión de GBA
-  y de Redux (todavía en proceso) basado en el proyecto de [ShadowOne333/The-Legend-of-Zelda-Redux](https://github.com/ShadowOne333/The-Legend-of-Zelda-Redux).
+  y de Redux (todavía en proceso).
 - Menú de idioma al arrancar (inglés, más los idiomas que construyas con tu propia ROM traducida).
 
 ## El constructor de assets
@@ -43,6 +44,19 @@ Copia los dos .3dsx a `sdmc:/3ds/`.
 - Música MSU-1
 - Dibujar con la GPU, y quizás 3D estereoscópico
 - Un lanzador en CIA
+
+## Créditos y enlaces
+
+Este repositorio no incluye ni distribuye ninguna ROM, parche ni datos del juego. Todo lo de abajo
+enlaza a las páginas de sus autores:
+
+- [snesrev/zelda3](https://github.com/snesrev/zelda3): la reimplementación en C sobre la que está hecho este port (MIT).
+- [Traducción al español de D_Skywalk](https://david.dantoine.org/proyecto/25/): la ROM o el parche traducido
+  que puedes usar con el constructor. Consíguelo con el autor y sigue sus instrucciones.
+- [A Link to the Past Redux de ShadowOne333](https://github.com/ShadowOne333/A-Link-to-the-Past-Redux)
+  (GPLv3): opcional, solo para las mecánicas y datos de Redux en los que estoy trabajando. No hay nada suyo en este repo.
+- [camthesaxman/zeldaalttp](https://github.com/camthesaxman/zeldaalttp): desensamblado de la versión de GBA.
+  Solo lo leí para entender cómo se comporta el original. No se copió código ni datos.
 
 ## Licencia
 
