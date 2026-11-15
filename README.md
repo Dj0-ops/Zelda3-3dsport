@@ -11,7 +11,8 @@ You need your own US ROM.
 
 ## What it does so far
 
-- Runs on an Old 3DS at about 29 frames per second, with the game logic at 60.
+- Runs on an Old 3DS with the game logic at 60 per second. The picture reaches about 59 in normal view;
+  in wide view it's 29 to 59 depending on the area (still being optimized).
 - Three view modes: normal (256 px), wide (400 px) and stretched.
 - The bottom screen shows the map, hearts, items and a few buttons.
 - A "QoL" mode with some quality of life changes, plus a few mechanics from the GBA version
@@ -43,6 +44,24 @@ Copy both .3dsx files to `sdmc:/3ds/`.
 - MSU-1 music
 - Drawing on the GPU, and maybe stereoscopic 3D
 - A CIA launcher
+
+## Credits and links
+
+This repo doesn't include or distribute any ROM, patch or game data. Everything below is linked to the
+authors' own pages:
+
+- [snesrev/zelda3](https://github.com/snesrev/zelda3): the C reimplementation this port is built on (MIT).
+- [Spanish translation by D_Skywalk](https://david.dantoine.org/proyecto/25/): the translated ROM or patch
+  you can use with the builder. Get it from the author and follow their instructions.
+- [A Link to the Past Redux by ShadowOne333](https://github.com/ShadowOne333/A-Link-to-the-Past-Redux)
+  (GPLv3): optional, only for the Redux mechanics and data I'm working on. Nothing from it is in this repo.
+- [camthesaxman/zeldaalttp](https://github.com/camthesaxman/zeldaalttp): disassembly of the GBA version.
+  I only read it to understand how the original behaves. No code or data was copied from it.
+
+## License
+
+MIT, same as zelda3. See [LICENSE](LICENSE) and [NOTICE.md](NOTICE.md).
+This is a fan project and has nothing to do with Nintendo.
 
 ## License
 
