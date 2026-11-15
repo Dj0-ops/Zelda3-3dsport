@@ -9,8 +9,12 @@ under `core/third_party`. To build it you need devkitPro, libctru and citro3d, w
 There is no Nintendo ROM, no data extracted from a ROM and no translation patch in this repository.
 Whoever uses it provides their own files, and they're only read on the console, from `sdmc:/3ds/zelda3/`.
 
-I looked at other projects (for example the GBA disassembly and the Redux patch) to understand how
-some things are supposed to behave. I didn't copy code or data from them.
+I read camthesaxman's GBA disassembly (https://github.com/camthesaxman/zeldaalttp) only to understand how the
+original behaves. I didn't copy code or data from it.
+
+The Spanish translation (D_Skywalk, https://david.dantoine.org/proyecto/25/) and A Link to the Past Redux
+(ShadowOne333, GPLv3, https://github.com/ShadowOne333/A-Link-to-the-Past-Redux) are not included; they are
+linked as the authors' own pages.
 
 ---
 
@@ -23,5 +27,9 @@ carpetas dentro de `core/third_party`. Para compilar hace falta devkitPro, libct
 En este repositorio no hay ninguna ROM de Nintendo, ni datos extraídos de una ROM, ni parches de traducción.
 Quien lo use pone sus propios archivos, y solo se leen en la consola, desde `sdmc:/3ds/zelda3/`.
 
-Miré otros proyectos (por ejemplo el desensamblado de GBA y el parche Redux) para entender cómo se
-supone que se comportan algunas cosas. No copié código ni datos de ellos.
+Leí el desensamblado de GBA de camthesaxman (https://github.com/camthesaxman/zeldaalttp) solo para entender cómo
+se comporta el original. No copié código ni datos de él.
+
+La traducción al español (D_Skywalk, https://david.dantoine.org/proyecto/25/) y A Link to the Past Redux
+(ShadowOne333, GPLv3, https://github.com/ShadowOne333/A-Link-to-the-Past-Redux) no se incluyen; se enlazan
+como páginas de sus propios autores.
