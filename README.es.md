@@ -56,6 +56,7 @@ Copia los dos .3dsx a `sdmc:/3ds/`.
 - aclaro que el builder solo es cosa de una vez, los mismo para la creacion de archivos, se generan una sola vez, a menos que se añadan mas idiomas se recomienda siempre que guarden su copia y el parche
 - si tienen una copia de sus partidas que extraigan de emuladores o otros medios, pueden colocarlas en las carpetas saves en formato .srm
 
+
 ## Créditos y enlaces
 
 Este repositorio no incluye ni distribuye ninguna ROM, parche ni datos del juego. Todo lo de abajo
