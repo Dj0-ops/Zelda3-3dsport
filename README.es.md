@@ -47,15 +47,13 @@ Copia los dos .3dsx a `sdmc:/3ds/`.
 
 # Instalacion
 
-- Ve a la seccion de lanzamientos, y alli descarga la ultima version disponible que sera un .zip
-- descomprime el .zip que te dara una carpeta que sera 3ds, dentro contendra zelda3ds y zelda3ds.3dsx
-- dentro de la carpeta zelda3ds colocar la rom americana que posean, y si poseen un parche en español(en este caso se uso la traduccion de [D_Skywalk](https://david.dantoine.org/proyecto/25/) para el proyecto) y se coloca dentro de la carpeta junto a la rom
-- luego la carpeta 3ds la copian en la raiz del juego
-- en la 3ds abren homebrew launcher y desde alli abren el zelda3ds.3dsx
-- si es la primera vez que abren el juego al iniciar pedira el zelda_assets.dat que no se proporcina aqui, les saldra un aviso de si quieren crear el archivo y le daran a la A alli, y abrira el builder, si tienen su rom americana limpia en formato sfc y si adicional tienen el parche en español, le dan a la A, en promedio deberian tardar 10 segundos, luego cuando este terminado le dan a la A y iniciaran el juego
-- aclaro que el builder solo es cosa de una vez, los mismo para la creacion de archivos, se generan una sola vez, a menos que se añadan mas idiomas se recomienda siempre que guarden su copia y el parche
-- si tienen una copia de sus partidas que extraigan de emuladores o otros medios, pueden colocarlas en las carpetas saves en formato .srm
+- Ve a la seccion de lanzamientos, y en el ultimo lanzamiento descargue el .zip y descomprimalo, ya sea en la pc o en la raiz de la tarjeta SD de su 3ds ya que dentro del zip esta la carpeta "3ds"al hacerlo encontrara zelda3ds.3dsx y una carpeta llamada zelda3
+- copia en la carpeta zelda3 su rom americana en formato .sfc y si tiene una rom parcheada o un parche(en este caso los unicos idiomas habilitados son español e ingles los demas se iran añadiendo, para el español use el parche de [D_Skywalk](https://david.dantoine.org/proyecto/25/)) coloquelo en esa carpeta
+- en su 3ds vaya a homebrew channel y busque el archivo zelda3ds y abralo, al inicio le pedira el archivo zelda_assets.dat que no se proporciona aqui, al ser la primera vez le da al boton "A" que abrira el constructor el cual detectara si tiene una rom el formato y si tiene un parche, le da al boton "A" luego de eso en unos 5 segundos por archivo(en total 10 por ambos) presiona de nuevo y regresara al hombre menu, y vuelve abrir el juego
+- como nota si tiene una partida de su rom en emulador ya sea .sav o srm coloquela en la carpeta SD:/3ds/zelda3/saves
+- al iniciar el juego mantiene presionado L para seleccionar el idioma que desea y R para seleccionar la partida guardada y listo el juego arrancara sin problema
 
+- consejo: guarden su rom y los parches que descarguen, ya que aun que despues de abrir por primera vez el juego no sera necesario el zelda_builder y no sea necesario crear de nuevo el zelda_assets.dat, en proximas actualizaciones el juego si se añade un nuevo idioma de ser necesario se avisara si es necesario construir de nuevo el archivo asi que conservelos siempre y tengan respaldos de sus partidas antes de cada actualiacion
 
 ## Créditos y enlaces
 
