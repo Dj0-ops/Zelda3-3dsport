@@ -49,12 +49,12 @@ Copia los dos .3dsx a `sdmc:/3ds/`.
 
 -Ve a la seccion de lanzamientos, y alli descarga la ultima version disponible que sera un .zip
 -descomprime el .zip que te dara una carpeta que sera 3ds, dentro contendra zelda3ds y zelda3ds.3dsx
-dentro de la carpeta zelda3ds colocar la rom americana que posean, y si poseen un parche en español(en este caso se uso la traduccion de D_Skywalk (https://david.dantoine.org/proyecto/25/) para el proyecto) y se coloca dentro de la carpeta junto a la rom
-luego la carpeta 3ds la copian en la raiz del juego
-en la 3ds abren homebrew launcher y desde alli abren el zelda3ds.3dsx
-si es la primera vez que abren el juego al iniciar pedira el zelda_assets.dat que no se proporcina aqui, les saldra un aviso de si quieren crear el archivo y le daran a la A alli, y abrira el builder, si tienen su rom americana limpia en formato sfc y si adicional tienen el parche en español, le dan a la A, en promedio deberian tardar 10 segundos, luego cuando este terminado le dan a la A y iniciaran el juego
-aclaro que el builder solo es cosa de una vez, los mismo para la creacion de archivos, se generan una sola vez, a menos que se añadan mas idiomas se recomienda siempre que guarden su copia y el parche
-si tienen una copia de sus partidas que extraigan de emuladores o otros medios, pueden colocarlas en las carpetas saves en formato .srm
+-dentro de la carpeta zelda3ds colocar la rom americana que posean, y si poseen un parche en español(en este caso se uso la traduccion de D_Skywalk (https://david.dantoine.org/proyecto/25/) para el proyecto) y se coloca dentro de la carpeta junto a la rom
+-luego la carpeta 3ds la copian en la raiz del juego
+-en la 3ds abren homebrew launcher y desde alli abren el zelda3ds.3dsx
+-si es la primera vez que abren el juego al iniciar pedira el zelda_assets.dat que no se proporcina aqui, les saldra un aviso de si quieren crear el archivo y le daran a la A alli, y abrira el builder, si tienen su rom americana limpia en formato sfc y si adicional tienen el parche en español, le dan a la A, en promedio deberian tardar 10 segundos, luego cuando este terminado le dan a la A y iniciaran el juego
+-aclaro que el builder solo es cosa de una vez, los mismo para la creacion de archivos, se generan una sola vez, a menos que se añadan mas idiomas se recomienda siempre que guarden su copia y el parche
+-si tienen una copia de sus partidas que extraigan de emuladores o otros medios, pueden colocarlas en las carpetas saves en formato .srm
 
 ## Créditos y enlaces
 
