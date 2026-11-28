@@ -9,7 +9,7 @@ English version: [README.md](README.md)
 **Este repositorio no contiene ROM, ni datos sacados de una ROM, ni parches de traducción, y nunca los tendrá.**
 Hace falta tu propia ROM americana.
 
-💬 **Comunidad:** [únete al Discord](https://discord.gg/M9WFHrMzYX) para dudas, errores y sugerencias.
+💬 **Comunidad:** [únete al Discord](https://discord.gg/Z7tZrk4q4e) para dudas, errores y sugerencias.
 
 ## Características (v0.1)
 
