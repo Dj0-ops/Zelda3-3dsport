@@ -15,7 +15,7 @@ Hace falta tu propia ROM americana.
   en vista ancha va de 29 a 59 según la zona (todavía en optimización).
 - Tres modos de vista: normal (256 px), ancha (400 px) y estirada.
 - En la pantalla de abajo se ve el mapa, los corazones, los objetos y unos botones.
-- Un modo "QoL" con algunas mejoras de comodidad, y algunas mecánicas de la versión de GBA
+- Un modo "Deluxe" con algunas mejoras de comodidad, y algunas mecánicas de la versión de GBA
   y de Redux (todavía en proceso).
 - Menú de idioma al arrancar (inglés, más los idiomas que construyas con tu propia ROM traducida).
 
