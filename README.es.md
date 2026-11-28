@@ -9,6 +9,8 @@ English version: [README.md](README.md)
 **Este repositorio no contiene ROM, ni datos sacados de una ROM, ni parches de traducción, y nunca los tendrá.**
 Hace falta tu propia ROM americana.
 
+https://discord.gg/M9WFHrMzYX
+
 ## Características (v0.1)
 
 - La lógica del juego va a 60 ticks por segundo estables en una Old 3DS. La imagen llega a unas 59 por segundo
