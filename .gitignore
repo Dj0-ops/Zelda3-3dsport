@@ -1,0 +1,41 @@
+# roms, data from roms, patches: never
+*.sfc
+*.smc
+*.swc
+*.fig
+*.rom
+*.ips
+*.bps
+*.ups
+*.xdelta
+*.dat
+*.srm
+*.sav
+
+# build output
+build/
+*.o
+*.d
+*.elf
+*.map
+*.3dsx
+*.smdh
+*.cia
+*.3ds
+
+# backups and local stuff
+*.bak
+*.bak[0-9]
+*.orig
+saves/
+*.log
+zelda3.ini
+prueba/
+t/
+__pycache__/
+*.pyc
+*.jpg
+*.jpeg
+.vscode/
+Thumbs.db
+desktop.ini
