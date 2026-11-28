@@ -9,7 +9,7 @@ Spanish version: [README.es.md](README.es.md)
 **This repository contains no ROM, no data extracted from a ROM and no translation patches, and it never will.**
 You need your own US ROM.
 
-💬 **Community:** [join the Discord](https://discord.gg/M9WFHrMzYX) for questions, bug reports and suggestions.
+💬 **Community:** [join the Discord](https://discord.gg/Z7tZrk4q4e) for questions, bug reports and suggestions.
 
 ## Features (v0.1)
 
